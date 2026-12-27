@@ -1,0 +1,51 @@
+{
+  "seed": 42,
+  "raw_count": 2527,
+  "external_count": 31,
+  "raw_status": {
+    "kept": 2384,
+    "excluded_conflicting_label": 6,
+    "excluded_out_of_scope": 137
+  },
+  "external_status": {
+    "kept": 30,
+    "excluded_matches_trashnet": 1
+  },
+  "counts": {
+    "train": {
+      "plastic": 336,
+      "paper": 698,
+      "metal": 286,
+      "glass": 348
+    },
+    "val": {
+      "metal": 61,
+      "paper": 150,
+      "plastic": 72,
+      "glass": 75
+    },
+    "test": {
+      "plastic": 72,
+      "paper": 149,
+      "metal": 62,
+      "glass": 75
+    },
+    "real": {
+      "paper": 10,
+      "glass": 6,
+      "metal": 5,
+      "plastic": 5
+    },
+    "ood": {
+      "trash": 4
+    }
+  },
+  "totals": {
+    "train": 1668,
+    "val": 358,
+    "test": 358,
+    "real": 26,
+    "ood": 4
+  },
+  "scope": "Exact decoded RGB pixel duplicates; perceptual near-duplicates are not ruled out."
+}

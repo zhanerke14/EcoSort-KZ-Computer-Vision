@@ -1,0 +1,13 @@
+# Temporary Python and notebook files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+*.env
+# Local configuration and generated experiments
+.streamlit/secrets.toml
+waste_final_*/
+.DS_Store
+Thumbs.db

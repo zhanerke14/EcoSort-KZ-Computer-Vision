@@ -1,0 +1,346 @@
+{
+  "checkpoint_sha256": "f2bac41944b27ee54e3327111ff366f265eeddbbb5789083d8bacd115e9f86e4",
+  "model_sha256": "4ec63fce5c0d9dcdd4e4e072ee1fe23b1ec82810f745914d8b90b1abd4049fd7",
+  "opset": 17,
+  "tested_count": 48,
+  "max_logit_abs_error": 1.6570091247558594e-05,
+  "all_predictions_match": true,
+  "results": [
+    {
+      "source": "0451ff1bff42aaf8bae20016ffaac230b188651648ba612e0f81b762db5ec029.png",
+      "class": "glass",
+      "prediction": "glass",
+      "confidence": 0.6458675861358643,
+      "max_logit_abs_error": 5.245208740234375e-06
+    },
+    {
+      "source": "09338900d0b4818afc80c80edc60be16679829a71aecaf23460718cb74314420.png",
+      "class": "glass",
+      "prediction": "glass",
+      "confidence": 0.8633124828338623,
+      "max_logit_abs_error": 4.76837158203125e-06
+    },
+    {
+      "source": "0a7e55329c26e4868387a16184245ec3b9d497c3eab20183ea83c354c409f245.png",
+      "class": "glass",
+      "prediction": "glass",
+      "confidence": 0.9061951041221619,
+      "max_logit_abs_error": 5.9604644775390625e-06
+    },
+    {
+      "source": "0cfed83e1b54d2744f838cfdf06f29d5752b8172cfe329707a89c19b714ce740.png",
+      "class": "glass",
+      "prediction": "glass",
+      "confidence": 0.9165118336677551,
+      "max_logit_abs_error": 9.298324584960938e-06
+    },
+    {
+      "source": "10c886a6650678732b850bee2855fc5faede08160f86bab416ba46683273137e.png",
+      "class": "glass",
+      "prediction": "glass",
+      "confidence": 0.5798071622848511,
+      "max_logit_abs_error": 1.0967254638671875e-05
+    },
+    {
+      "source": "11debc19cb86dc19b08a153035c7fe74c3ee6107a58f04085ccf411be166da97.png",
+      "class": "glass",
+      "prediction": "glass",
+      "confidence": 0.9787954688072205,
+      "max_logit_abs_error": 5.245208740234375e-06
+    },
+    {
+      "source": "1abb8c43e25360d8dd7dc24dd49753a99dd7702db3d733776b950912d3125dc9.png",
+      "class": "glass",
+      "prediction": "glass",
+      "confidence": 0.9885637760162354,
+      "max_logit_abs_error": 3.6954879760742188e-06
+    },
+    {
+      "source": "1dee3ba904efcd9233a557a58346e7cfbbcabfbf5044f3394f255ae3656175fe.png",
+      "class": "glass",
+      "prediction": "glass",
+      "confidence": 0.9968711733818054,
+      "max_logit_abs_error": 3.0994415283203125e-06
+    },
+    {
+      "source": "1f3a3cd6d416af9d44276b601fb340a65d025397c3199154845d5a3035d288db.png",
+      "class": "glass",
+      "prediction": "glass",
+      "confidence": 0.966311514377594,
+      "max_logit_abs_error": 4.3585896492004395e-06
+    },
+    {
+      "source": "1fb5f3b94a067bafaf2be9d7be93d46c60f892c43ee593e6e0de071ad8da3580.png",
+      "class": "glass",
+      "prediction": "glass",
+      "confidence": 0.9976890087127686,
+      "max_logit_abs_error": 3.814697265625e-06
+    },
+    {
+      "source": "215d8152141f531003bfff32cb8623b09b6280aed8061db58ed829531c18d5b7.png",
+      "class": "glass",
+      "prediction": "glass",
+      "confidence": 0.8143199682235718,
+      "max_logit_abs_error": 2.384185791015625e-06
+    },
+    {
+      "source": "21987b54490d51ab333c7f3a0b8d8010f3712dff7d50a94254f583e01be20e43.png",
+      "class": "glass",
+      "prediction": "paper",
+      "confidence": 0.6685555577278137,
+      "max_logit_abs_error": 1.4871358871459961e-05
+    },
+    {
+      "source": "02e753192e686fe8a9fc1398de64741c0287f7182614b2e2c76e8380ff2e3b01.png",
+      "class": "metal",
+      "prediction": "metal",
+      "confidence": 0.7870028018951416,
+      "max_logit_abs_error": 1.5497207641601562e-05
+    },
+    {
+      "source": "0349d4561a28cfde0caf13a77f3b463b4683ff122ea468c76030c5da29f46e25.png",
+      "class": "metal",
+      "prediction": "metal",
+      "confidence": 0.9043479561805725,
+      "max_logit_abs_error": 3.814697265625e-06
+    },
+    {
+      "source": "0c90291598985bfae9241213c17b115fb3069bc740d5a84a74d3bbbee6b22fa7.png",
+      "class": "metal",
+      "prediction": "metal",
+      "confidence": 0.7787384986877441,
+      "max_logit_abs_error": 4.0531158447265625e-06
+    },
+    {
+      "source": "0e6eb814fb3010619e515225b83408bf0043fe5f63330e17b133fc9b7b6e6905.png",
+      "class": "metal",
+      "prediction": "metal",
+      "confidence": 0.9228845238685608,
+      "max_logit_abs_error": 7.152557373046875e-06
+    },
+    {
+      "source": "18ce7595690446a92f8c642f91f98cf87ee98ff9898f22080c64bc7d067fda1d.png",
+      "class": "metal",
+      "prediction": "metal",
+      "confidence": 0.9023256301879883,
+      "max_logit_abs_error": 4.0531158447265625e-06
+    },
+    {
+      "source": "1eceda923f2b6c1fef428366013ea72d0b23b4df153c5ab133885d9c71cf6d7c.png",
+      "class": "metal",
+      "prediction": "metal",
+      "confidence": 0.7634426951408386,
+      "max_logit_abs_error": 5.900859832763672e-06
+    },
+    {
+      "source": "21174ff45a9b38e3b709fa7b9556ae14accc4af1e407087e2a552981f9c7f1fc.png",
+      "class": "metal",
+      "prediction": "metal",
+      "confidence": 0.9868306517601013,
+      "max_logit_abs_error": 7.3909759521484375e-06
+    },
+    {
+      "source": "2abbb4bcd321a8b6e5ebe4c6405762f7d563e0a0fa29bd647b9ae9228d2e2a48.png",
+      "class": "metal",
+      "prediction": "metal",
+      "confidence": 0.9964479207992554,
+      "max_logit_abs_error": 3.814697265625e-06
+    },
+    {
+      "source": "2e0ccf1d1c18ed058efe3e7828d39c930736e5a1aae668787f6943b3db1e1955.png",
+      "class": "metal",
+      "prediction": "metal",
+      "confidence": 0.9861047863960266,
+      "max_logit_abs_error": 4.76837158203125e-06
+    },
+    {
+      "source": "320517d0a19bf4b42294f84fa532c4104a2bdb973d1500112909a7635000d2c1.png",
+      "class": "metal",
+      "prediction": "metal",
+      "confidence": 0.9664853811264038,
+      "max_logit_abs_error": 4.291534423828125e-06
+    },
+    {
+      "source": "3e589b6858259cdb4e32c2679174fcb7d887685df771d8148a7ce896b1b1069a.png",
+      "class": "metal",
+      "prediction": "metal",
+      "confidence": 0.9549048542976379,
+      "max_logit_abs_error": 1.1920928955078125e-06
+    },
+    {
+      "source": "422743985221ed0a88614bc4d77a7ee79e825cb418c574e085d6ef3f5ef2ef34.png",
+      "class": "metal",
+      "prediction": "metal",
+      "confidence": 0.900506317615509,
+      "max_logit_abs_error": 9.417533874511719e-06
+    },
+    {
+      "source": "024abf5459540dd0e47626a808feaae0c018e5824bc3762d388953185af6e6af.png",
+      "class": "paper",
+      "prediction": "paper",
+      "confidence": 0.9833478331565857,
+      "max_logit_abs_error": 3.7550926208496094e-06
+    },
+    {
+      "source": "02fe814d5163c5c6571336a3636f992831fc9c070ed37cef96f9f64f86339de0.png",
+      "class": "paper",
+      "prediction": "paper",
+      "confidence": 0.9995318651199341,
+      "max_logit_abs_error": 6.4373016357421875e-06
+    },
+    {
+      "source": "03e4b6c260bf4a694aec5b8a41728244b223027cacff567ccdb47e8c95be066a.png",
+      "class": "paper",
+      "prediction": "paper",
+      "confidence": 0.9830874800682068,
+      "max_logit_abs_error": 2.5033950805664062e-06
+    },
+    {
+      "source": "08885b64a067cdbcd6cad7b9670a27696b0fe78ba287760fbcaaf16f5f514c92.png",
+      "class": "paper",
+      "prediction": "paper",
+      "confidence": 0.9914150834083557,
+      "max_logit_abs_error": 5.7220458984375e-06
+    },
+    {
+      "source": "0d37f4b7f5f6ea963835cbbdcaa435face1cf331bded1fc9dd3dec3bb39548f6.png",
+      "class": "paper",
+      "prediction": "paper",
+      "confidence": 0.9740973711013794,
+      "max_logit_abs_error": 4.0531158447265625e-06
+    },
+    {
+      "source": "0d5774d35f0338e145e96e55646c09379823c65ff71e4bbbd7ac74e4efa04953.png",
+      "class": "paper",
+      "prediction": "paper",
+      "confidence": 0.9892388582229614,
+      "max_logit_abs_error": 3.0994415283203125e-06
+    },
+    {
+      "source": "0e6f6df20ea8e77a445bf04eff89ba1d430e4496215da12d26eebc23ba5573ab.png",
+      "class": "paper",
+      "prediction": "paper",
+      "confidence": 0.9780791401863098,
+      "max_logit_abs_error": 5.245208740234375e-06
+    },
+    {
+      "source": "0eaa7d115cf941182033ab5ec81f9a9802a523b886152927e9a122380d9239fa.png",
+      "class": "paper",
+      "prediction": "paper",
+      "confidence": 0.9991315007209778,
+      "max_logit_abs_error": 2.384185791015625e-06
+    },
+    {
+      "source": "0f093665ef6af33807d4e861d1d3538cfeb0ecbe140fcaad52cdd802f7be6302.png",
+      "class": "paper",
+      "prediction": "paper",
+      "confidence": 0.7859426736831665,
+      "max_logit_abs_error": 3.337860107421875e-06
+    },
+    {
+      "source": "134a4991aa89a9aeb2ed43e80e6bf4a0f9e0a07393d1f58cdd0fc94123f7132b.png",
+      "class": "paper",
+      "prediction": "paper",
+      "confidence": 0.9914229512214661,
+      "max_logit_abs_error": 8.58306884765625e-06
+    },
+    {
+      "source": "138cf31c656a5cd7c2287bbb5c89a736e0201aeb693287e54ade0fa2b1fcc22a.png",
+      "class": "paper",
+      "prediction": "paper",
+      "confidence": 0.8429759740829468,
+      "max_logit_abs_error": 5.7220458984375e-06
+    },
+    {
+      "source": "1434203ce8c14136487507d86f7b6a0cb6f407aab952e83b6d71d034d16a0d3d.png",
+      "class": "paper",
+      "prediction": "paper",
+      "confidence": 0.7755327224731445,
+      "max_logit_abs_error": 9.059906005859375e-06
+    },
+    {
+      "source": "0381c0c542a7f5c680a6531ae750a55e65147384b0aef411fe0ddc9425a5f6db.png",
+      "class": "plastic",
+      "prediction": "plastic",
+      "confidence": 0.9557432532310486,
+      "max_logit_abs_error": 8.58306884765625e-06
+    },
+    {
+      "source": "0ba893debaba9c7583fb971dc51ec84e1df1d754f976a740ef039515b1407fdc.png",
+      "class": "plastic",
+      "prediction": "plastic",
+      "confidence": 0.9985766410827637,
+      "max_logit_abs_error": 1.0013580322265625e-05
+    },
+    {
+      "source": "18380a0c504e10e72009db6fce1b5ddb8a0aa340ad2b0094948464e4bbc48c15.png",
+      "class": "plastic",
+      "prediction": "plastic",
+      "confidence": 0.999822199344635,
+      "max_logit_abs_error": 9.059906005859375e-06
+    },
+    {
+      "source": "1f70959f6202c1b08c04ed8de354bec6187ffdfdb332e6bb184f765d8a14b4c9.png",
+      "class": "plastic",
+      "prediction": "metal",
+      "confidence": 0.8447926640510559,
+      "max_logit_abs_error": 8.106231689453125e-06
+    },
+    {
+      "source": "201af3f11e7c1dbd1c92227eca6433f798c9370aee0cbe3ba4a0d0e65d849bac.png",
+      "class": "plastic",
+      "prediction": "plastic",
+      "confidence": 0.9993209838867188,
+      "max_logit_abs_error": 1.33514404296875e-05
+    },
+    {
+      "source": "2585288dc54d32edb6bada5adf5ee7f25f4632c47f3dcc6759dc1767c1cbbf8a.png",
+      "class": "plastic",
+      "prediction": "plastic",
+      "confidence": 0.9980103373527527,
+      "max_logit_abs_error": 7.152557373046875e-06
+    },
+    {
+      "source": "29b5a1bd6f88c1dc454bbf9ea914919ac5fb8e19d444ef8c18ef4d8f976370a8.png",
+      "class": "plastic",
+      "prediction": "plastic",
+      "confidence": 0.8653958439826965,
+      "max_logit_abs_error": 1.6570091247558594e-05
+    },
+    {
+      "source": "2d23e9b1aef87baaf6a7e4ebf40c853b272a8f5790b73ee068d96fb6dffe775b.png",
+      "class": "plastic",
+      "prediction": "plastic",
+      "confidence": 0.9991656541824341,
+      "max_logit_abs_error": 7.62939453125e-06
+    },
+    {
+      "source": "3015a4e4f99ec515cd6dd9b943602a6dde0f57bd96a964fcb0c6ab1882e52785.png",
+      "class": "plastic",
+      "prediction": "plastic",
+      "confidence": 0.9903560876846313,
+      "max_logit_abs_error": 5.7220458984375e-06
+    },
+    {
+      "source": "34085024f2693a73e9def68b5c904bde9c494ec5327a50556098ee3aea4e2577.png",
+      "class": "plastic",
+      "prediction": "plastic",
+      "confidence": 0.997400164604187,
+      "max_logit_abs_error": 9.059906005859375e-06
+    },
+    {
+      "source": "34e529127fb45dd53bdbf02c950f6cba5e287462a879649797505f5db3f5ee00.png",
+      "class": "plastic",
+      "prediction": "plastic",
+      "confidence": 0.9938965439796448,
+      "max_logit_abs_error": 9.775161743164062e-06
+    },
+    {
+      "source": "35353421c25ae54ef4340e3cefb81904b0125bcdd96af5b88611a5136718b1f5.png",
+      "class": "plastic",
+      "prediction": "plastic",
+      "confidence": 0.9988898634910583,
+      "max_logit_abs_error": 8.821487426757812e-06
+    }
+  ]
+}

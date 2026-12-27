@@ -1,0 +1,5 @@
+﻿source,predicted,confidence,rejected
+real_test/trash/trash 01.jfif,paper,0.7499701976776123,True
+real_test/trash/trash 02.png,paper,0.9499878287315369,False
+real_test/trash/trash 04.jpg,metal,0.3332589566707611,True
+real_test/trash/trash 05.jpg,plastic,0.4684482216835022,True

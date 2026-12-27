@@ -1,0 +1,11 @@
+{
+  "architecture": "mobilenet_v2",
+  "classes": [
+    "glass",
+    "metal",
+    "paper",
+    "plastic"
+  ],
+  "threshold": 0.75,
+  "checkpoint_sha256": "f2bac41944b27ee54e3327111ff366f265eeddbbb5789083d8bacd115e9f86e4"
+}
