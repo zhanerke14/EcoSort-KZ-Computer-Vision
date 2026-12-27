@@ -152,3 +152,11 @@ py -m http.server 8502
 ## English summary
 
 **EcoSort KZ** is a four-class household waste image classification project developed for Computer Vision 1 at Astana International University. ResNet18 and MobileNetV2 were compared using the same stratified train/validation/test split. MobileNetV2 was selected based on validation accuracy and its compact checkpoint; it achieved 93.02% on the TrashNet test set (333/358), with macro F1 of 0.9183, and 88.46% on the small external test (23/26). The final classifier is available in a Streamlit interface and a browser-based ONNX PWA. This private academic repository includes the completed report, original training notebook, data archives, trained models, metrics, and demonstration source files. Third-party imagery is not relicensed by this repository.
+
+## Лицензия және деректер көздері
+
+- Жобаның авторлық бағдарламалық коды — MIT License.
+- TrashNet деректер жиынтығы — MIT License.
+- Деректер жиынтығының авторлары: Gary Thung, Mindy Yang (2016).
+- Дереккөз: https://github.com/garythung/trashnet
+- Сыртқы фотосуреттерге жобаның MIT лицензиясы қолданылмайды. Оларды тарату құқықтары расталмаған.
